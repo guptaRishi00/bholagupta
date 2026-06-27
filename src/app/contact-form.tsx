@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 
-const WHATSAPP_NUMBER = "917235021112"; // +91 72350 21112
+const WHATSAPP_NUMBER = "919836664511"; // +91 98366 64511
 
 const SERVICES = [
   "Banking Services",

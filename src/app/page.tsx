@@ -5,12 +5,10 @@ import ContactForm from "./contact-form";
 /* Data                                                                */
 /* ------------------------------------------------------------------ */
 
-const PHONE_PRIMARY = "+91 72350 21112";
-const PHONE_PRIMARY_TEL = "+917235021112";
-const PHONE_SECONDARY = "+91 98366 64511";
-const PHONE_SECONDARY_TEL = "+919836664511";
+const PHONE_PRIMARY = "+91 98366 64511";
+const PHONE_PRIMARY_TEL = "+919836664511";
 const EMAIL = "Karan.anugupta.gupta291@gmail.com";
-const WHATSAPP = "https://wa.me/917235021112";
+const WHATSAPP = "https://wa.me/919836664511";
 const ADDRESS_LINE1 = "553, Jessore Road, Opposite Sarajini Naidu College";
 const ADDRESS_LINE2 = "Kolkata – 700028, West Bengal";
 const MAPS_QUERY =
@@ -451,7 +449,7 @@ export default function Home() {
           <div className="relative mx-auto grid w-full max-w-6xl gap-12 px-5 py-20 sm:px-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-center lg:py-28">
             <div className="animate-rise">
               <span className="inline-flex items-center gap-2 rounded-full border border-gold-500/40 bg-gold-500/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-gold-300">
-                Maa Vidyalaxmi Nandini Enterprise
+                Maa Vidya and Nandani enterprises
               </span>
               <h1 className="mt-6 font-display text-4xl font-bold leading-[1.1] sm:text-5xl lg:text-6xl">
                 Bhola Gupta
@@ -579,11 +577,11 @@ export default function Home() {
                 <span className="h-px w-6 bg-gold-500" /> About Us
               </span>
               <h2 className="mt-4 font-display text-3xl font-bold text-ink sm:text-4xl">
-                Maa Vidyalaxmi Nandini Enterprise
+                Maa Vidya and Nandani enterprises
               </h2>
               <p className="mt-5 text-base leading-7 text-ink-soft">
-                Led by <strong className="text-ink">Bhola Gupta</strong>, Maa
-                Vidyalaxmi Nandini Enterprise is a Kolkata-based consultancy
+                Led by <strong className="text-ink">Bhola Gupta</strong>, Maa Vidya
+                and Nandani enterprises is a Kolkata-based consultancy
                 bringing together builders, financial and tax expertise under a
                 single, dependable roof.
               </p>
@@ -783,12 +781,6 @@ export default function Home() {
                       >
                         {PHONE_PRIMARY}
                       </a>
-                      <a
-                        href={`tel:${PHONE_SECONDARY_TEL}`}
-                        className="block font-semibold text-ink hover:text-gold-600"
-                      >
-                        {PHONE_SECONDARY}
-                      </a>
                     </div>
                   </li>
                   <li className="flex items-start gap-4">
@@ -922,7 +914,7 @@ export default function Home() {
                     BHOLA GUPTA
                   </div>
                   <div className="text-[10px] uppercase tracking-[0.18em] text-gold-400">
-                    Maa Vidyalaxmi Nandini Enterprise
+                    Maa Vidya and Nandani enterprises
                   </div>
                 </div>
               </div>
@@ -984,7 +976,7 @@ export default function Home() {
 
           <div className="mt-10 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-6 text-xs text-cream/50 sm:flex-row">
             <p>
-              © {2026} Maa Vidyalaxmi Nandini Enterprise. All rights reserved.
+              © {2026} Maa Vidya and Nandani enterprises. All rights reserved.
             </p>
             <p>
               Bhola Gupta — Builders, Financial &amp; Tax Consultant, Kolkata.

@@ -21,10 +21,10 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: "Bhola Gupta — Builders, Financial & Tax Consultant | Kolkata",
   description:
-    "Bhola Gupta of Maa Vidyalaxmi Nandini Enterprise — 360+ services across Banking, Loans, GST, ITR, CA Services, Company Registration, Builders, Travel & IT solutions in Kolkata.",
+    "Bhola Gupta of Maa Vidya and Nandani enterprises — 360+ services across Banking, Loans, GST, ITR, CA Services, Company Registration, Builders, Travel & IT solutions in Kolkata.",
   keywords: [
     "Bhola Gupta",
-    "Maa Vidyalaxmi Nandini Enterprise",
+    "Maa Vidya and Nandani enterprises",
     "financial consultant Kolkata",
     "GST filing Kolkata",
     "income tax return ITR",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
       "360+ services in Finance & Taxation. Banking, Loans, GST, ITR, CA, Company Registration, Builders, Travel & IT — Jessore Road, Kolkata.",
     type: "website",
     locale: "en_IN",
-    siteName: "Maa Vidyalaxmi Nandini Enterprise",
+    siteName: "Maa Vidya and Nandani enterprises",
   },
   icons: {
     icon: "/favicon.ico",
